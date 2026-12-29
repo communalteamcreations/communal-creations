@@ -25,9 +25,13 @@ systems, tuning them, and keeping good hardware in use instead of in a
 landfill. Current project: turning a $400 budget into $1,000 through
 flips and website work.
 
-### Software tweaking
-Experiments in making computers faster and more useful — system tuning,
-small utilities, and workflow automation for small business work.
+### Computer tweaking software
+Building software that tweaks computers — a utility that tunes a PC for
+performance: cleaning up startup programs and background bloat, applying
+sensible Windows and driver settings, checking temperatures and hardware
+health, and guiding safe overclocking/undervolting so older machines run
+fast and stable again. The goal is a one-click tune-up that regular people
+and small businesses can trust, instead of sketchy "optimizer" apps.
 
 ## Ideas we're exploring
 
@@ -50,6 +54,8 @@ small utilities, and workflow automation for small business work.
   before calling anything a deal.
 - **Community tech help** — helping neighbors with PC builds, upgrades,
   BIOS updates, and troubleshooting.
+- **Free tune-up days** — using our tweaking software to speed up
+  neighbors' and small businesses' computers for free.
 
 ## Philosophy
 
